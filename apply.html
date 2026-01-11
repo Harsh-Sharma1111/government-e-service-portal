@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Apply for Services</title>
+    </head>
+    <body>
+        <h1>Application Form</h1>
+        <form action="confirm.html">
+        <fieldset>
+            <legend>Fill your details</legend>
+            Name: <input type="text" required><br><br>
+            Date of Birth: <input type="date" required><br><br>
+            Gender:
+            <input type="radio" name="gender" required>Male
+            <input type="radio" name="gender">Female
+            <input type="radio" name="gender">Other<br><br>
+            Mobile Number: <input type="tel" pattern="[0-9]{10}" required><br><br>
+            Email: <input type="email" required><br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Address Details</legend>
+            Address: <br>
+            <textarea rows="3" cols="30" required></textarea><br><br>
+            City: <input type="text" required><br><br>
+            State: <input type="text" required><br><br>
+            Pincode: <input type="text" pattern="[0-9]{6}" required><br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Service Details</legend>
+            Select Service:
+            <select name="service" required>
+                <option value="">Service Options</option>
+                <option value="birth">Birth Certificate</option>
+                <option value="death">Death Certificate</option>
+                <option value="marriage">Marriage Certificate</option>
+                <option value="property">Property Registration</option>
+                <option value="vehicle">Vehicle Registration</option>
+            </select><br><br>
+            Proof of Identity:
+            <select name="identity" required>
+                <option value="">Select Identity Proof</option>
+                <option value="aadhar">Aadhar Card</option>
+                <option value="voter">Voter ID</option>
+                <option value="passport">Passport</option>
+                <option value="driving">Driving License</option>
+            </select><br><br>
+            Upload Document: <input type="file" accept=".pdf,.jpg,.png" required><br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Declaration</legend>
+            <input type="checkbox" required> I hereby declare that all the information provided is true and correct to the best of my knowledge.<br><br>
+        </fieldset>
+        <br>
+        <input type="submit" value="Submit Application">
+        </form>
+    </body>
+</html>

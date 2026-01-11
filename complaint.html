@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Complaint Form</title>
+    </head>
+    <body>
+        <h1>File a complaint</h1>
+        <form action="confirm.html">
+        <fieldset>
+            <legend>Complainant Details</legend>
+            Name: <input type="text" required><br><br>
+            Email: <input type="email" required><br><br>
+            Mobile Number: <input type="tel" pattern="[0-9]{10}" required><br><br>
+            </fieldset>
+            <fieldset>
+                <legend>Complaint Category:</legend>
+                <select name="category" required>
+                    <option value="">Select Category</option>
+                    <option value="service">Service Quality</option>
+                    <option value="corruption">Corruption</option>
+                    <option value="delay">Delay in Service</option>
+                    <option value="other">Other</option>
+                </select><br><br>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Complaint Details:</legend>
+                <textarea rows="5" cols="40" placeholder="Describe your complaint here..." required></textarea><br><br>
+            </fieldset>
+            <input type="submit" value="Submit Complaint">
+        </form>
+    </body>
+</html>
